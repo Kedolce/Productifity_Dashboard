@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root{
+    --deepForest: #102c26;
+    --champagne: #f7e7ce;
+}
+
+body{
+    color: var(--champagne);
+    background-color: var(--deepForest);
+}
+
+section{
+    margin: 100px 0;
+}
+
+button{
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+
+li{
+    list-style: decimal;
+}
+
+input{
+    padding: 5px;
+    max-width: 200px;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.mainContainer{
+    max-width: 750px;
+    width: 90%;
+    margin: 50px auto;
+}
+
+.heroHeader, #clockSection{
+    text-align: center;
+    margin: 10px 0;
+}
+
+#quoteSection h3, span{
+    font-weight: 500;
+}
+#quoteSection span{
+    color: red;
+}

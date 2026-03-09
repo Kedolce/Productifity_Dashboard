@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="mainContainer">
+        <h1 class="heroHeader">Productivity Dashboard</h1>
+
+        <section id="clockSection">
+            <p id="clock"></p>
+        </section>
+
+        <section id="quoteSection">
+            <h3>The Strongest always stand <span>alone.</span></h3>
+        </section>
+
+        <section id="todoSection">
+            <h2>Todo List</h2>
+
+            <input type="text" id="taskInput" placeholder="Input Task...">
+            <button id="addTaskBtn">Add</button>
+            <input type="number" id="deleteIndex" placeholder="nomor task">
+            <button id="deleteBtn">Delete</button>
+            <ul id="taskList"></ul>
+        </section>
+
+        <section id="notesSection">
+            <h2>Notes</h2>
+        </section>
+
+        <button id="darkModeBtn">Dark Mode</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
